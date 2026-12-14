@@ -1,0 +1,20 @@
+# Artificial intelligence (AI) is technology that lets computers perform tasks that usually require human abilities, such as understanding language, recognizing images, or finding patterns.
+# An AI agent is a system that can take in information, choose actions, and carry them out to work toward a goal. Some agents can use tools or take several steps on their own.
+# A chatbot mainly responds to messages in a conversation. An AI agent may also take actions—such as searching for information or updating a file—to complete a task. Some chatbots have agent-like abilities, so the distinction depends on what the system can do.
+# Autonomous decision-making means a system chooses what to do without a person directing every individual step. The system still follows its design and rules, and people may set limits or review its actions.
+
+# B Work toward a goal by observing, deciding and acting
+# A. Tool
+# B. Retain relevant previous information
+# C. Python
+# A. It can plan and take actions using tools
+
+# 1. The program prompts the student to enter a college-related question.
+# 2. The student_agent function converts the input to lowercase for consistent keyword matching.
+# 3. It checks for keywords such as “timing,” “assignment,” “placement,” “exam,” “library,” and “holiday.”
+# 4. When a keyword is found, the function returns the corresponding response.
+# 5. If no keyword matches, it asks the student to provide more information.
+# 6. The program continues accepting questions until the student enters “exit.”
+# 7. It then displays a closing message and terminates.
+
+
